@@ -1,10 +1,12 @@
+
+
 # Electromyography (EMG) data controller
 
 This project is currently in development and it's meant to process EMG muscle data using machine learning algorithm to generate control commands.
 
 ![Live dashboard using Dash by plotly](https://i.imgur.com/0bKAc9m.png)
 
-This is a student project, it's goint to have a basic machine learning algorithm to control a Arduino-Uno based robotic hand or any other device or it could be used as a controller. Arduino send voltage from non-invasive on-skin electrodes (EMG).
+This is a student project, it's going to have a basic machine learning algorithm to control a Arduino-Uno based robotic hand or any other device or it could be used as a controller. Arduino send voltage from non-invasive on-skin electrodes (EMG).
 Repository contains arduino source code for passing raw EMG data to computer and python3 code for analyzing and sending control signals.
 
 ### What's done:
